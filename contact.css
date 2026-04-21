@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-image: url(images/bg.gif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: fadeInPage 0.5s ease-in;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    gap: 3%;
+    padding-top: 5vh;
+    padding-left: 210px;
+    font-family: 'Satisfy', cursive;
+}
+
+.nav a {
+    color: #91caff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: lighter;
+    text-shadow:
+        0 0 5px #62ffe5,
+        0 0 10px #4186a5,
+        0 0 20px rgb(145, 178, 255),
+        0 0 30px rgb(0, 170, 255);
+}
+
+.info {
+    text-align: center;
+    color: #ffffff;
+    font-size: 30px;
+    padding-top: 100px;
+    margin-bottom: 20px;
+    font-family: 'Sour Gummy', sans-serif;
+    text-shadow:
+        0 0 5px #62ffe5,
+        0 0 10px #4186a5,
+        0 0 20px rgb(145, 178, 255),
+        0 0 30px rgb(0, 170, 255);
+}
+
+.nav :hover {
+    color: #746e5c;
+}
+
+@keyframes fadeInPage {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

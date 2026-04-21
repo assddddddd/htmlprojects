@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-image: url(images/bg.gif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: fadeInPage 0.5s ease-in;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    gap: 3%;
+    padding-top: 5vh;
+    padding-left: 100px;
+    font-family: 'Satisfy', cursive;
+}
+
+.nav a {
+    color: #91caff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: lighter;
+    text-shadow:
+        0 0 5px #62ffe5,
+        0 0 10px #4186a5,
+        0 0 20px rgb(145, 178, 255),
+        0 0 30px rgb(0, 170, 255);
+}
+
+.pfp {
+    display: flex;
+    justify-content: left;
+    width: 70px;
+    height: 70px;
+}
+
+.pfp img {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.pfp img:hover {
+    transform: scale(1.5);
+}
+
+.msgs {
+    flex-wrap: wrap;
+}
+
+#msg {
+    margin-top: 200px;
+    text-align: center;
+    color: #386681;
+    font-size: 70px;
+    margin-bottom: 10px;
+    font-family: 'Oi', cursive;
+    text-shadow:
+        0 0 5px #62ffe5,
+        0 0 10px #4186a5,
+        0 0 20px rgb(145, 178, 255),
+        0 0 30px rgb(0, 170, 255);
+}
+
+#msg1 {
+    text-align: center;
+    color: #6292ae;
+    font-size: 30px;
+    margin: 5px;
+    font-family: 'Oi', cursive;
+    text-shadow:
+        0 0 5px #26405b,
+        0 0 10px #4186a5,
+        0 0 20px rgb(145, 178, 255),
+        0 0 30px rgb(13, 40, 54);
+}
+
+#msg2 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 20px;
+    margin-top: 10px;
+    font-family: 'Sour Gummy', sans-serif;
+    text-shadow:
+        0 0 5px #62ffe5,
+        0 0 10px #4186a5,
+        0 0 20px rgb(145, 178, 255),
+        0 0 30px rgb(0, 170, 255);
+}
+
+.nav :hover {
+    color: #746e5c;
+}
+
+@keyframes fadeInPage {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
